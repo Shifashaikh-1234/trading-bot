@@ -1,0 +1,63 @@
+2026-02-02 20:48:05,074 | INFO | CLI started
+2026-02-02 20:48:11,473 | INFO | CLI started
+2026-02-02 20:51:28,039 | INFO | Binance Futures client initialized
+2026-02-02 20:59:19,459 | INFO | Order request received: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'price': None}
+2026-02-02 20:59:19,783 | INFO | Binance Futures client initialized
+2026-02-02 20:59:19,783 | INFO | Placing order | Symbol=BTCUSDT, Side=BUY, Type=MARKET, Qty=0.001, Price=None
+2026-02-02 20:59:21,721 | INFO | Order response: {}
+2026-02-02 21:01:18,720 | INFO | Order request received: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'price': None}
+2026-02-02 21:01:19,034 | INFO | Binance Futures client initialized
+2026-02-02 21:01:19,034 | INFO | Placing order | Symbol=BTCUSDT, Side=BUY, Type=MARKET, Qty=0.001, Price=None
+2026-02-02 21:01:21,210 | INFO | Order response: {}
+2026-02-02 21:01:43,346 | INFO | Order request received: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 50000.0}
+2026-02-02 21:01:43,642 | INFO | Binance Futures client initialized
+2026-02-02 21:01:43,643 | INFO | Placing order | Symbol=BTCUSDT, Side=SELL, Type=LIMIT, Qty=0.001, Price=50000.0
+2026-02-02 21:01:44,189 | INFO | Order response: {}
+2026-02-02 21:04:04,622 | INFO | Order request received: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'price': None}
+2026-02-02 21:04:04,944 | INFO | Binance Futures Testnet client initialized correctly
+2026-02-02 21:04:04,944 | INFO | Placing order | Symbol=BTCUSDT, Side=BUY, Type=MARKET, Qty=0.001, Price=None
+2026-02-02 21:04:05,263 | ERROR | Order placement failed: APIError(code=-2014): API-key format invalid.
+2026-02-02 21:04:05,263 | ERROR | CLI execution failed: APIError(code=-2014): API-key format invalid.
+2026-02-02 21:13:32,428 | INFO | Order request received: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'price': None}
+2026-02-02 21:13:32,730 | INFO | Binance Futures Testnet client initialized correctly
+2026-02-02 21:13:32,730 | INFO | Placing order | Symbol=BTCUSDT, Side=BUY, Type=MARKET, Qty=0.001, Price=None
+2026-02-02 21:13:33,694 | ERROR | Order placement failed: APIError(code=-2014): API-key format invalid.
+2026-02-02 21:13:33,694 | ERROR | CLI execution failed: APIError(code=-2014): API-key format invalid.
+2026-02-02 21:14:14,163 | INFO | Binance Futures Testnet client initialized correctly
+2026-02-02 21:14:22,631 | INFO | Binance Futures Testnet client initialized correctly
+2026-02-02 21:15:13,390 | INFO | Order request received: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'price': None}
+2026-02-02 21:15:13,709 | INFO | Binance Futures Testnet client initialized correctly
+2026-02-02 21:15:13,709 | INFO | Placing order | Symbol=BTCUSDT, Side=BUY, Type=MARKET, Qty=0.001, Price=None
+2026-02-02 21:15:14,353 | ERROR | Order placement failed: APIError(code=-2014): API-key format invalid.
+2026-02-02 21:15:14,353 | ERROR | CLI execution failed: APIError(code=-2014): API-key format invalid.
+2026-02-02 21:17:23,187 | INFO | Order request received: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'price': None}
+2026-02-02 21:17:23,187 | ERROR | CLI execution failed: name 'os' is not defined
+2026-02-02 21:17:53,797 | INFO | Order request received: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'price': None}
+2026-02-02 21:17:53,797 | ERROR | CLI execution failed: 'NoneType' object is not subscriptable
+2026-02-02 21:18:50,607 | INFO | Order request received: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'price': None}
+2026-02-02 21:18:50,607 | ERROR | CLI execution failed: 'NoneType' object is not subscriptable
+2026-02-02 21:19:55,377 | INFO | Binance Futures Testnet client initialized correctly
+2026-02-02 21:20:08,719 | INFO | Binance Futures Testnet client initialized correctly
+2026-02-02 21:21:04,348 | INFO | Order request received: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'price': None}
+2026-02-02 21:21:04,651 | INFO | Binance Futures Testnet client initialized correctly
+2026-02-02 21:21:04,651 | INFO | Placing order | Symbol=BTCUSDT, Side=BUY, Type=MARKET, Qty=0.001, Price=None
+2026-02-02 21:21:05,078 | ERROR | Order placement failed: APIError(code=-2014): API-key format invalid.
+2026-02-02 21:21:05,078 | ERROR | CLI execution failed: APIError(code=-2014): API-key format invalid.
+2026-02-02 21:23:09,733 | INFO | Binance Futures Testnet client initialized
+2026-02-02 21:23:09,733 | INFO | Placing order | Symbol=BTCUSDT, Side=BUY, Type=MARKET, Qty=0.001, Price=None
+2026-02-02 21:23:10,413 | ERROR | Order placement failed: APIError(code=-2014): API-key format invalid.
+2026-02-02 21:23:10,414 | ERROR | APIError(code=-2014): API-key format invalid.
+2026-02-03 12:28:23,969 | ERROR | No module named 'binance'
+2026-02-03 12:29:40,660 | INFO | Binance Futures Testnet client initialized
+2026-02-03 12:29:40,660 | INFO | Placing REAL order | BTCUSDT BUY MARKET qty=0.001 price=None
+2026-02-03 12:29:42,557 | ERROR | APIError(code=-2014): API-key format invalid.
+2026-02-03 12:30:34,294 | INFO | Binance Futures Testnet client initialized
+2026-02-03 12:30:34,294 | INFO | Placing REAL order | BTCUSDT BUY MARKET qty=0.001 price=None
+2026-02-03 12:30:34,577 | ERROR | APIError(code=-2014): API-key format invalid.
+2026-02-03 12:32:13,719 | INFO | Binance Futures Testnet client initialized
+2026-02-03 12:32:13,721 | INFO | Placing REAL order | BTCUSDT BUY MARKET qty=0.001 price=None
+2026-02-03 12:32:14,615 | ERROR | APIError(code=-2014): API-key format invalid.
+2026-02-03 12:33:46,095 | INFO | DRY_RUN enabled — simulating order execution
+2026-02-03 12:33:46,095 | INFO | Mock order response: {'orderId': 1770102226, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'cumQty': '0.001', 'avgPrice': '50000', 'type': 'MARKET', 'side': 'BUY', 'timestamp': '2026-02-03T07:03:46.095307'}
+2026-02-03 12:34:17,384 | INFO | DRY_RUN enabled — simulating order execution
+2026-02-03 12:34:17,385 | INFO | Mock order response: {'orderId': 1770102257, 'symbol': 'BTCUSDT', 'status': 'NEW', 'cumQty': '0.001', 'avgPrice': '52000.0', 'type': 'LIMIT', 'side': 'SELL', 'timestamp': '2026-02-03T07:04:17.384970'}
